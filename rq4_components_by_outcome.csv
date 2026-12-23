@@ -1,0 +1,22 @@
+group,level,studies,participants,ids,comp_favourable,comp_total,comp_magnitude,se_favourable,se_total,se_magnitude,int_favourable,int_total,int_magnitude,att_favourable,att_total,att_magnitude,goal_favourable,goal_total,goal_magnitude
+Participation,Voluntary,5,1001,A01;A21;A39;A44;A58,2,2,d 0.33; beta 0.47,0,1,0.38 pts,2,2,beta 0.06--0.26,0,0,,1,2,+27.7/+38.3 pp; ns
+Participation,Compulsory,2,1387,A42;A45,0,1,ns,0,1,d -0.02,0,1,d -0.06,0,1,d -0.09,0,0,
+Participation,Not reported,7,3534,A22;A24;A25;A49;A50;A52;A55,2,2,d 0.30--0.71,3,4,d 0.40; beta 0.15--0.24; ns,0,2,Deltabeta -0.07; ns,1,2,beta 0.32; ns,1,1,86%
+Pedagogical approach,Experiential,5,1031,A01;A21;A42;A50;A58,3,4,d 0.33--0.71; beta 0.47; ns,0,1,0.38 pts,1,1,beta 0.26,0,0,,0,1,ns
+Pedagogical approach,Project-based,3,374,A44;A52;A58,2,2,d 0.30--0.33,1,1,d 0.40,1,1,beta 0.06,0,0,,0,0,
+Pedagogical approach,"Canvas, design thinking or business plan",2,401,A39;A44,0,0,,0,0,,1,1,beta 0.06,0,0,,1,1,+27.7/+38.3 pp
+Pedagogical approach,Not reported,6,4473,A22;A24;A25;A45;A49;A55,0,0,,2,4,d -0.02; beta 0.15--0.24; ns,0,3,d -0.06; Deltabeta -0.07; ns,1,3,d -0.09; beta 0.32; ns,1,1,86%
+Format,Extracurricular programme,3,418,A39;A44;A58,1,1,d 0.33,0,0,,1,1,beta 0.06,0,0,,1,1,+27.7/+38.3 pp
+Format,Intensive experience (5–10 days),2,400,A01;A50,1,1,d 0.71,0,1,0.38 pts,0,0,,0,0,,0,1,ns
+Format,Curricular course,6,2807,A22;A42;A45;A49;A52;A55,1,2,d 0.30; ns,2,3,d -0.02 to 0.40; beta 0.24,0,2,d -0.06; Deltabeta -0.07,1,2,d -0.09; beta 0.32,1,1,86%
+Format,Junior enterprise or university ecosystem,3,2297,A21;A24;A25,1,1,beta 0.47,1,2,beta 0.15; ns,1,2,beta 0.26; ns,0,1,ns,0,0,
+Duration,Up to two weeks,2,400,A01;A50,1,1,d 0.71,0,1,0.38 pts,0,0,,0,0,,0,1,ns
+Duration,Two weeks to four months,3,95,A39;A52;A58,2,2,d 0.30--0.33,1,1,d 0.40,0,0,,0,0,,1,1,+27.7/+38.3 pp
+Duration,One academic term,3,1701,A22;A42;A45,0,1,ns,1,2,d -0.02; beta 0.24,0,1,d -0.06,1,2,d -0.09; beta 0.32,0,0,
+Duration,"Longer, variable or not reported",6,3726,A21;A24;A25;A44;A49;A55,1,1,beta 0.47,1,2,beta 0.15; ns,2,4,beta 0.06--0.26; Deltabeta -0.07; ns,0,1,ns,1,1,86%
+Population,Undergraduates,10,5140,A21;A22;A24;A25;A42;A45;A50;A52;A55;A58,4,5,d 0.30--0.71; beta 0.47; ns,3,5,d -0.02 to 0.40; beta 0.15--0.24; ns,1,4,d -0.06; beta 0.26; Deltabeta -0.07; ns,1,3,d -0.09; beta 0.32; ns,0,0,
+Population,Technical students,2,425,A44;A49,0,0,,0,0,,1,1,beta 0.06,0,0,,1,1,86%
+Population,Vulnerable youth or subsistence entrepreneurs,2,357,A01;A39,0,0,,0,1,0.38 pts,0,0,,0,0,,1,2,+27.7/+38.3 pp; ns
+Evaluation design,Comparison group,2,357,A01;A39,0,0,,0,1,0.38 pts,0,0,,0,0,,1,2,+27.7/+38.3 pp; ns
+Evaluation design,Pre–post,5,1525,A42;A45;A50;A52;A58,3,4,d 0.30--0.71; ns,1,2,d -0.02 to 0.40,0,1,d -0.06,0,1,d -0.09,0,0,
+Evaluation design,Observational exposure,7,4040,A21;A22;A24;A25;A44;A49;A55,1,1,beta 0.47,2,3,beta 0.15--0.24; ns,2,4,beta 0.06--0.26; Deltabeta -0.07; ns,1,2,beta 0.32; ns,1,1,86%

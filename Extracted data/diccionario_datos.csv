@@ -1,0 +1,108 @@
+tabla,columna,descripcion
+estudios,ID,Identificador del artículo (A01–A61); clave de unión con todas las tablas
+estudios,ID_muestra,Identificador de muestra declarado en la extracción
+estudios,muestra_cluster,Clave de muestra independiente para modelos con dependencia (A51 y A53 comparten M-A51/A53)
+estudios,posible_solapamiento,Solapamiento de muestra posible o confirmado con otro estudio
+estudios,referencia,Referencia APA verificada en el PDF
+estudios,doi,DOI verificado (texto si no está en el PDF)
+estudios,anio,Año de publicación (numérico)
+estudios,paises_iso3,"Países del estudio, códigos ISO-3 separados por "";"""
+estudios,n_paises,Número de países
+estudios,incluye_ecuador,Sí / Parcial (Ecuador mezclado con otros países sin desagregar) / No
+estudios,solo_ecuador,TRUE si la muestra es exclusivamente ecuatoriana
+estudios,poblacion_cod,"Código de población (EU, EP, ET, EMP, MEMP, MUJ, ACAD, EJEC, ADUL, JOV)"
+estudios,poblacion,Etiqueta de la población
+estudios,diseno_cod,"Código de diseño armonizado (T, TD, PP, ECA, CE, VAL, CUAL, MIX, CONF)"
+estudios,diseno,Etiqueta del diseño armonizado
+estudios,n_analizado,Tamaño muestral analizado (numérico; ver n_unidad)
+estudios,n_unidad,"Unidad del n (personas por defecto; casos, empresas, pares, etc.)"
+estudios,pct_mujeres,Porcentaje de mujeres (vacío si no se reporta o es ambiguo)
+estudios,usa_pls_sem,Usa PLS-SEM
+estudios,usa_cb_sem,Usa SEM basado en covarianzas
+estudios,usa_regresion,"Usa regresión (MCO, logit, probit)"
+estudios,usa_conglomerados,Usa análisis de conglomerados
+estudios,usa_ml,Usa aprendizaje automático
+estudios,usa_qca_nca,Usa fsQCA o NCA
+estudios,rq4_intervencion,Sí / Parcial / No: presenta intervención formativa
+estudios,n_constructos,Filas en constructos
+estudios,n_efectos,Filas en efectos
+estudios,n_correlaciones,Filas en correlaciones
+estudios,n_discrepancias,Discrepancias internas documentadas
+estudios,*_texto,Versión textual original de la extracción (con matices)
+efectos,ID_efecto,Clave única del efecto
+efectos,ID,Artículo
+efectos,analisis,Análisis o modelo de origen
+efectos,predictor,Predictor/exposición tal como lo nombra la extracción
+efectos,outcome,Variable resultado
+efectos,tipo_estadistico_texto,Tipo de estadístico (texto)
+efectos,tipo_cod,"Código del estadístico: beta_std, b_unstd, rho, r, ame, logit_b, probit_b, or, mean_diff, d_z, beta_diff, indirect_std, r2, f2, F, t, U, chi2, phi, tau_b, nca_d, fsqca, fit, classifier, beta_unclear, beta_std_calc, otro"
+efectos,valor,Valor numérico del estadístico (vacío si es compuesto)
+efectos,valor_texto,Valor original con anotaciones
+efectos,valor_compuesto,"TRUE si el valor reúne varios números (índices de ajuste, etc.)"
+efectos,ee,Error estándar o DE bootstrap numérico (solo si corresponde al mismo estadístico)
+efectos,t_o_z,"Estadístico t, z o CR numérico"
+efectos,wald,Estadístico de Wald (logit)
+efectos,p_exacto,p exacto cuando se reporta
+efectos,p_operador,"""<"", "">"" o ""="" cuando p se reporta como cota"
+efectos,p_cota,"Cota de p (p. ej., 0.001 en ""<0.001""; p = 0.000 se registra como <0.001)"
+efectos,significativo_05,"Sí / No según p ≤ 0,05 cuando es determinable"
+efectos,n,n numérico del efecto (vacío si son varios grupos)
+efectos,n_aproximado,TRUE si el n es aproximado (≈)
+efectos,ajustado,TRUE si el efecto está ajustado por otras variables
+efectos,ajustado_por,Covariables del modelo
+efectos,predictor_cat,Categoría armonizada del predictor (reglas de palabras clave; revisar)
+efectos,outcome_cat,Categoría armonizada del outcome (reglas de palabras clave; revisar)
+efectos,fuente,Tabla y página del artículo
+efectos,origen_dato,Reportado / Calculado por el revisor
+correlaciones,ID_correlacion,Clave única
+correlaciones,"variable_1, variable_2",Variables (siglas expandidas en A17 y A57)
+correlaciones,variable_*_original,Etiqueta original del artículo
+correlaciones,r,Correlación de orden cero
+correlaciones,n,n numérico
+correlaciones,n_aproximado,TRUE si el n es aproximado (subgrupos de A33)
+correlaciones,"var1_cat, var2_cat",Categorías armonizadas
+correlaciones,par_cat,Par de categorías ordenado alfabéticamente (clave para agrupar)
+correlaciones,z_fisher,atanh(r)
+correlaciones,var_z,1/(n−3)
+correlaciones,ee_z,√var_z
+correlaciones,r_calculado_por_revisor,TRUE si r se derivó (A11: √r²)
+correlaciones,subgrupo,Total / Mujeres / Hombres / Participantes
+correlaciones,tipo,Tipo de correlación
+correlaciones,fuente,Tabla y página
+tamanos_efecto,ID_es,Clave única del tamaño del efecto
+tamanos_efecto,tipo_es,"d_z (pre-post), g de Hedges (grupos), ln OR (proporciones) o z de Fisher (correlaciones)"
+tamanos_efecto,outcome / outcome_cat,Resultado y categoría
+tamanos_efecto,comparacion,Sentido de la comparación
+tamanos_efecto,es,Tamaño del efecto
+tamanos_efecto,var_es,Varianza muestral
+tamanos_efecto,ee_es,Error estándar
+tamanos_efecto,n_total,n total
+tamanos_efecto,nota,Advertencias específicas
+pre_post,"m_pre, de_pre, m_post, de_post",Medias y DE reportadas
+pre_post,m_dif,Diferencia de medias reportada o calculada
+pre_post,de_dif_reportada,DE de las diferencias (si se reporta)
+pre_post,t_reportado,t pareado reportado
+pre_post,de_dif_usada,DE de la diferencia usada (reportada o M_dif·√n/t)
+pre_post,d_z,M_dif / DE_dif
+pre_post,var_d_z,1/n + d_z²/(2n)
+pre_post,r_prepost_implicita,Correlación pre-post implícita
+pre_post,d_av,(M_post − M_pre) / promedio de DE
+grupos,"n1, m1, de1, n2, m2, de2",Datos por grupo
+grupos,de_combinada,DE combinada
+grupos,d_cohen,(M1 − M2)/DE combinada
+grupos,J,Corrección de Hedges
+grupos,g_hedges,d·J
+grupos,var_g,(n1+n2)/(n1·n2) + g²/(2(n1+n2))
+grupos,ee_g,√var_g
+proporciones,"p1, p2",Proporciones por grupo
+proporciones,OR,Razón de odds grupo 1 vs grupo 2
+proporciones,ln_OR,Logaritmo natural de la OR
+proporciones,ee_ln_OR,√(1/a+1/b+1/c+1/d) con conteos derivados de n·p
+constructos,(tabla completa),"Una fila por constructo medido: naturaleza, rol, instrumento, ítems, escala, fiabilidad (RQ2). naturaleza_cat = categoría por reglas."
+perfiles_rq1,(tabla completa),Características de la muestra y perfiles/tipologías (RQ1).
+resultados_rq3,(tabla completa),Hallazgos con valores y clasificación de la evidencia de brecha (RQ3).
+intervenciones_rq4,(tabla completa),Intervenciones formativas y su evaluación (RQ4).
+brechas_ksa,(tabla completa),Discrepancias capacidad–importancia de 45 KSA (A19).
+discrepancias,(tabla completa),Problemas internos de cada artículo detectados en la verificación.
+citas,(tabla completa),Citas textuales y su estado de verificación contra el PDF.
+verificacion_vs_excel,(tabla completa),Comparación con la matriz original de los expertos.

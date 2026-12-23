@@ -1,0 +1,332 @@
+ID,campo,valor_excel_original,valor_verificado,estado,comentario
+A01,n (General),n= 296 Cuantitativo;               n= 34 cualitativa,296 (ITT); 17% sin postest y 30% sin seguimiento; 99 con al menos un dato faltante,,
+A01,Diseño (General),Experimental,ECA piloto (aleatorización estratificada; control en lista de espera) + componente cualitativo,,
+A01,Magnitud del efecto (RQ3),"Pérdida de datos por deserción del 33% (atrición), satisfacción cualitativa de participantes.",Ver hojas Efectos / RQ3_Resultados,,
+A01,¿Presenta intervención? (RQ4),Sí,Sí,,
+A01,RQ4 diseño,(ver Excel original),,Corregido,ECA piloto con lista de espera (no pre-post); adherencia 48%; sin efectos ITT significativos; no mide intención ni competencias emprendedoras.
+A02,n (General),n = 98,98,,
+A02,Diseño (General),Transversal,Transversal analítico,,
+A02,Magnitud del efecto (RQ3),Tamaño del efecto grande (f2=1.805) para la influencia del emprendimiento femenino sobre las capacidades emprendedoras.,Ver hojas Efectos / RQ3_Resultados,,
+A02,¿Presenta intervención? (RQ4),No,No,,
+A02,Modelo,(ver Excel original),,Matizado,Hipótesis de orden superior → dimensiones son relaciones de medida.
+A03,n (General),n = 328,328 (33 excluidas por no cumplir criterios); pretest n = 47,,
+A03,Diseño (General),Transversal,Validación de instrumento (transversal),,
+A03,Magnitud del efecto (RQ3),"Validación factorial confirmatoria CFI = 0.96, RMSEA = 0.05",Ver hojas Efectos / RQ3_Resultados,,
+A03,¿Presenta intervención? (RQ4),Parcial,No,,
+A03,RQ3 Magnitud,(ver Excel original),,Corregido,"CFI = 0,96 y RMSEA = 0,05 no existen en el artículo; valores reales en Efectos/RQ3. Sin medias de puntuación: no aporta evidencia de brecha."
+A03,Diseño,(ver Excel original),,Corregido,Validación de instrumento
+A03,RQ4 intervención,(ver Excel original),,Corregido,No presenta intervención (Excel: Parcial).
+A04,n (General),n = 1197,1197 mujeres (UABC 718; ITSON 479),,
+A04,Diseño (General),Transversal,Transversal analítico,,
+A04,Magnitud del efecto (RQ3),"PET→PSP: β=0,809 (f²=1,900); PET→BUO: β=0,260 (f²=0,040); PSP→BUO: β=0,413 (f²=0,100); PET→ENI: β=0,131 (f²=0,010); PSP→ENI: β=0,177 (f²=0,017); BUO→ENI: β=0,427 (f²=0,188).",Ver hojas Efectos / RQ3_Resultados,,
+A04,¿Presenta intervención? (RQ4),No,No,,
+A04,Correlaciones,(ver Excel original),,Ampliado,Matriz 4×4 que reproduce las rutas publicadas.
+A05,n (General),n = 252,252,,
+A05,Diseño (General),Transversal,Transversal analítico (no evalúa una intervención),,
+A05,Magnitud del efecto (RQ3),TS-10 a Calificaciones altas: beta = 0.252,Ver hojas Efectos / RQ3_Resultados,,
+A05,¿Presenta intervención? (RQ4),Sí,"No (exposición percibida a prácticas pedagógicas, no intervención evaluada)",,
+A05,General Instrumentos/Validez,(ver Excel original),,Corregido,Celdas desplazadas en el Excel (contenían texto de A04); restaurados desde el PDF.
+A05,RQ3 brecha,(ver Excel original),,Corregido,"La brecha en emprendimiento (2,94 < 3,0) no es significativa al recalcular (t = −0,95; p = 0,34)."
+A05,RQ4 intervención,(ver Excel original),,Corregido,"No es una intervención: estudio transversal de percepciones (Excel: Sí, currículo 1 semestre)."
+A06,n (General),n = 889 (383 de Brasil y 506 de Chile). Representa el 74.3% de la población diana disponible.,889 (Brasil 383; Chile 506),,
+A06,Diseño (General),Transversal,Transversal analítico,,
+A06,Magnitud del efecto (RQ3),"Odds Ratio (OR). En el caso de Brasil, se identificaron mayores oportunidades de intención emprendedora al estar en una institución privada (OR 4.2), vivir con familiares (OR 8.457) y tener ingresos f",Ver hojas Efectos / RQ3_Resultados,,
+A06,¿Presenta intervención? (RQ4),No,No,,
+A06,RQ3 significancia,(ver Excel original),,Corregido,"OR 4,2 de institución privada tiene p = 0,053 (n.s.)."
+A07,n (General),n=1105,1105,,
+A07,Diseño (General),Predictivo,Transversal analítico,,
+A07,Magnitud del efecto (RQ3),"Beta = 0.42 (actitud -> intención), Beta = 0.38 (autoeficacia -> intención); R² = 0.51",Ver hojas Efectos / RQ3_Resultados,,
+A07,¿Presenta intervención? (RQ4),No,No,,
+A07,General Validez,(ver Excel original),,Corregido,Celda desplazada en el Excel (contenía BUO de A04); fiabilidades reales restauradas.
+A07,RQ3 Magnitud,(ver Excel original),,Corregido,"0,42/0,38 y R² = 0,51 no existen en el artículo; reales: actitud→IE 0,86, autoeficacia→IE 0,19, sin R²."
+A07,Diseño,(ver Excel original),,Corregido terminología,"""Predictivo"" → transversal analítico."
+A08,n (General),n = 771,771,,
+A08,Diseño (General),Transversal,Transversal descriptivo (ACP por subgrupos),,
+A08,Magnitud del efecto (RQ3),"No reportado. Las cargas factoriales de las Tablas 6–15 no constituyen tamaños de efecto de las relaciones entre perfil, competencias y desempeño empresarial.",Ver hojas Efectos / RQ3_Resultados,,
+A08,¿Presenta intervención? (RQ4),No,No,,
+A08,General Instrumentos,(ver Excel original),,Corregido,El artículo no identifica la Escala de Valores de Schwartz como instrumento; Schwartz es marco teórico.
+A08,RQ1 perfiles,(ver Excel original),,Matizado,"Los ""perfiles"" son ACP por subgrupo, sin pruebas de comparación."
+A09,n (General),n = 200,"200 (pública 50; privada 150, según la Tabla 1)",,
+A09,Diseño (General),Transversal,Transversal analítico,,
+A09,Magnitud del efecto (RQ3),Control a Intención: Pública O = 0.083 (no sig) vs Privada O = 0.326 (sig).,Ver hojas Efectos / RQ3_Resultados,,
+A09,¿Presenta intervención? (RQ4),No,No,,
+A09,RQ3 Magnitud,(ver Excel original),,Verificado con matiz,"Valores de control (0,083 pública; 0,326 privada) correctos; la Tabla 4 del artículo está mal rotulada."
+A09,General Características,(ver Excel original),,Ampliado,Inconsistencias sociodemográficas internas documentadas.
+A10,n (General),"n = 50,582",Modelos 1 y 2: 36.152 propietarios; Modelo 3: 11.473 emprendedores potenciales,,
+A10,Diseño (General),Transversal,Transversal analítico (datos secundarios),,
+A10,Magnitud del efecto (RQ3),"Efectos marginales promedio (AME); por ejemplo, ser mujer reduce la probabilidad de poseer habilidades digitales superiores en un 4.0% y la de emprender por oportunidad en un 2.8%. A su vez, un mayor ",Ver hojas Efectos / RQ3_Resultados,,
+A10,¿Presenta intervención? (RQ4),No,No,,
+A10,n,(ver Excel original),,Ampliado,50.582 registros; 36.152 propietarios y 11.473 potenciales en los modelos.
+A11,n (General),n = 404,404 (Chile 262; Ecuador 142),,
+A11,Diseño (General),Transversal,Transversal analítico,,
+A11,Magnitud del efecto (RQ3),"Beta = 0.48 (resiliencia -> marshalling), Beta = 0.35 (marshalling -> apoyo social), Beta = 0.41 (apoyo social -> intención sostenible); R² = 0.52",Ver hojas Efectos / RQ3_Resultados,,
+A11,¿Presenta intervención? (RQ4),No,No,,
+A11,RQ3 Magnitud,(ver Excel original),,Corregido,"0,48 / 0,35 / 0,41 y R² = 0,52 no existen; reales 0,400 / 0,350 / 0,146 / 0,399; R² = 0,168."
+A11,Muestra,(ver Excel original),,Pendiente,Posible solapamiento con A30.
+A12,n (General),n = 422,422,,
+A12,Diseño (General),Transversal,Transversal analítico,,
+A12,Magnitud del efecto (RQ3),"Relaciones directas: EL→PS: β=0,014; EL→BDA: β=0,190; EL→TEP: β=0,660; EL→TIC: β=0,668; EL→TR: β=0,719; BDA→PS: β=0,414; TEP→PS: β=0,063; TIC→PS: β=0,137; TR→PS: β=0,216. Mediaciones: vía BDA β=0,079;",Ver hojas Efectos / RQ3_Resultados,,
+A12,¿Presenta intervención? (RQ4),No,No,,
+A12,Pertinencia,(ver Excel original),,Matizado,"Ejecutivos de TI, no emprendedores."
+A13,n (General),n = 383,383 (el resumen indica 384),,
+A13,Diseño (General),Transversal,Transversal analítico,,
+A13,Magnitud del efecto (RQ3),rs = 0.885 (Emprendimiento digital con Calidad de vida),Ver hojas Efectos / RQ3_Resultados,,
+A13,¿Presenta intervención? (RQ4),No,No,,
+A13,n,(ver Excel original),,Verificado con matiz,383 en el método; 384 en el resumen.
+A14,n (General),"n = 79 (39 peruanas, 40 venezolanas)",79 (39 peruanas y 40 venezolanas según el método; 38 y 41 según las limitaciones),,
+A14,Diseño (General),Otro,Transversal descriptivo posterior a talleres (sin pretest ni comparador),,
+A14,Magnitud del efecto (RQ3),"No reportado (El estudio reporta una varianza explicada acumulada del 57.66% mediante Análisis de Componentes Principales y un pseudo $R^2$ de Nagelkerke de 0.881 en la regresión logística, pero omite",Ver hojas Efectos / RQ3_Resultados,,
+A14,¿Presenta intervención? (RQ4),Sí,Sí (descripción; efecto no evaluado),,
+A14,RQ4 diseño,(ver Excel original),,Corregido,Talleres con medición única posterior; regresión logística con separación completa.
+A15,n (General),n = 446,446,,
+A15,Diseño (General),Transversal,Transversal analítico,,
+A15,Magnitud del efecto (RQ3),"Beta = 0.36 (comportamiento financiero -> PBC), Beta = 0.48 (PBC -> intención e-emprendedora); R² = 0.45",Ver hojas Efectos / RQ3_Resultados,,
+A15,¿Presenta intervención? (RQ4),No,No,,
+A15,RQ3 Magnitud,(ver Excel original),,Corregido,"0,36 / 0,48 / R² = 0,45 no existen; reales 0,342 (FB→PBC), 0,243 (FA→PBC), 0,681 (PBC→DEI); R² = 0,280 y 0,464."
+A16,n (General),n = 996,996 (91 excluidas por inconsistencias),,
+A16,Diseño (General),Transversal,Transversal analítico,,
+A16,Magnitud del efecto (RQ3),"Relaciones directas: SN→SE: β=0,220; SN→EA: β=0,515; SN→EI: β=0,032; EA→EI: β=0,781; SE→EI: β=0,127; EC→EI: β=0,027; EC→EA: β=0,059; EC→SE: β=0,358. Efectos indirectos reportados: SN→EI=0,430; EC→EI=0",Ver hojas Efectos / RQ3_Resultados,,
+A16,¿Presenta intervención? (RQ4),No,Parcial (estudiantes en asignaturas obligatorias de emprendimiento; efecto no evaluado),,
+A16,Ajuste,(ver Excel original),,Matizado,El texto interpreta χ² significativo como buen ajuste; norma subjetiva con AFC deficiente.
+A17,n (General),n = 570,570,,
+A17,Diseño (General),Transversal,Transversal analítico,,
+A17,Magnitud del efecto (RQ3),β = 0.152 (Atributos personales sobre intención),Ver hojas Efectos / RQ3_Resultados,,
+A17,¿Presenta intervención? (RQ4),No,No,,
+A17,RQ3 Magnitud,(ver Excel original),,Verificado,"β = 0,152; p = 0,001."
+A17,Correlaciones,(ver Excel original),,Ampliado,Matriz de correlaciones latentes extraída (Tabla II).
+A18,n (General),n = 868,868,,
+A18,Diseño (General),Transversal,Transversal analítico,,
+A18,Magnitud del efecto (RQ3),"Se reportan tamaños de efecto f2 (ej. f2=0.138 para autoeficacia hacia intención, considerado un efecto medio) y coeficientes path (ej. B=0.369).",Ver hojas Efectos / RQ3_Resultados,,
+A18,¿Presenta intervención? (RQ4),No,No,,
+A18,RQ3 Magnitud,(ver Excel original),,Verificado,"f² = 0,138; β = 0,369."
+A18,Correlaciones,(ver Excel original),,Ampliado,Matriz de correlaciones latentes extraída (Tabla 3).
+A19,n (General),"Panel Delphi: n = 20 expertos en la primera ronda, n = 19 en la segunda y n = 15 en la tercera. Estudiantes: Censo de n ",Delphi: 20 / 19 / 15 por ronda; EIQ: 46 utilizables; CQ: 32 utilizables,,
+A19,Diseño (General),Transversal,Mixto: consenso Delphi + encuesta transversal descriptiva de necesidades,,
+A19,Magnitud del efecto (RQ3),Rankings RDM altos para desarrollo de planes de negocio y finanzas,Ver hojas Efectos / RQ3_Resultados,,
+A19,¿Presenta intervención? (RQ4),Sí,"Parcial (propuesta de marco curricular, no evaluada)",,
+A19,Diseño,(ver Excel original),,Corregido,"Mixto (Delphi + encuesta descriptiva), no transversal cuantitativo puro."
+A19,RQ4 tipo de evaluación,(ver Excel original),,Corregido,El RDM compara capacidad e importancia en un solo momento; no es pretest-postest.
+A19,n,(ver Excel original),,Ampliado,EIQ 46 y CQ 32 utilizables de 54.
+A20,n (General),"n = 2,771",2771 (el AFC reporta N = 2991),,
+A20,Diseño (General),Transversal,Transversal analítico,,
+A20,Magnitud del efecto (RQ3),"Correlaciones: EA–ECI r=0,818; EC–ECI r=0,551; PG–ECI r=0,194. SEM, según el texto: EA→ECI β=0,521; EC→ECI β=0,175; PG→ECI β=−0,047; EA×EC→ECI β=0,043; EA×PG→ECI β=−0,004. Varianza explicada: R²(ECI)=",Ver hojas Efectos / RQ3_Resultados,,
+A20,¿Presenta intervención? (RQ4),No,No (exposición a asignaturas solo descriptiva),,
+A20,n,(ver Excel original),,Verificado con matiz,2771 participantes (el AFC informa 2991).
+A20,Correlaciones,(ver Excel original),,Ampliado,Matriz de Pearson extraída (Tabla 2).
+A21,n (General),n = 549,549 (287 participantes; 262 no participantes),,
+A21,Diseño (General),Transversal,Transversal analítico (exposición educativa observacional),,
+A21,Magnitud del efecto (RQ3),"Coeficiente diferencial en trayectoria JEE-Intención: Innovación (JE-NJE = 0.329), autoeficacia (0.315), riesgos (0.260).",Ver hojas Efectos / RQ3_Resultados,,
+A21,¿Presenta intervención? (RQ4),Sí,Parcial (exposición observacional),,
+A21,Correlaciones,(ver Excel original),,Ampliado,Matriz 3×3 que reproduce las rutas; diferencias multigrupo asignadas desde la Tabla 4.
+A22,n (General),n = 314 (Muestra analítica depurada),"314 (tras excluir puntuaciones < 3,00 en intenciones y actitudes hacia la sostenibilidad empresarial)",,
+A22,Diseño (General),Transversal,Transversal analítico,,
+A22,Magnitud del efecto (RQ3),"Se documentan efectos positivos mediante coeficientes, tales como la influencia del Altruismo sobre las Actitudes (\beta=0.29), los Aspectos Curriculares sobre las Actitudes (\beta=0.32), las Actitude",Ver hojas Efectos / RQ3_Resultados,,
+A22,¿Presenta intervención? (RQ4),No,Parcial (percepción de la educación recibida en un curso de emprendimiento y responsabilidad social),,
+A22,Coeficientes,(ver Excel original),,Corregido,Tablas 2 y 4 con filas desplazadas; valores tomados de la Figura 2.
+A23,n (General),n = 693,693,,
+A23,Diseño (General),Predictivo,Transversal analítico,,
+A23,Magnitud del efecto (RQ3),"Beta = 0.32 (competencias emocionales -> autoeficacia), Beta = 0.41 (autoeficacia -> intención); R² = 0.44",Ver hojas Efectos / RQ3_Resultados,,
+A23,¿Presenta intervención? (RQ4),No,No,,
+A23,RQ3 Magnitud,(ver Excel original),,Corregido,"0,32/0,41/R² = 0,44 (RQ3) y 0,42 (RQ4) no existen. Reales: CE→autoeficacia 0,539; CE→IE 0,216; autoeficacia→IE 0,295; actitud→IE −0,131 (no estandarizados, Tabla 6); R² IE = 0,332."
+A23,Técnica,(ver Excel original),,Corregido,"CB-SEM en AMOS 24, no PLS-SEM."
+A24,n (General),"n = 1,690","1690 (privada 888; pública 802) + 217 (Tec, 2017)",,
+A24,Diseño (General),Transversal,"Transversal analítico (comparación de cohortes 2014 vs 2017, no panel)",,
+A24,Magnitud del efecto (RQ3),"Relaciones directas significativas: SN→SE: β=0,284; SN→ATT: β=0,540; EC→SE: β=0,463; EC→ATT: β=0,161; SE→EI: β=0,257; ATT→EI: β=0,819. Efectos indirectos reportados: SN→EI=0,515; EC→EI=0,251. Varianza",Ver hojas Efectos / RQ3_Resultados,,
+A24,¿Presenta intervención? (RQ4),No,Parcial (exposición observacional al ecosistema universitario),,
+A24,General Hallazgos,(ver Excel original),,Corregido,"""γ32 = 0,251 n.s."" es un efecto indirecto (directo = 0,000), reproducido por el revisor; resuelve la duda de la Fase 1."
+A25,n (General),n = 320,320,,
+A25,Diseño (General),Transversal,Transversal analítico,,
+A25,Magnitud del efecto (RQ3),,Ver hojas Efectos / RQ3_Resultados,,
+A25,¿Presenta intervención? (RQ4),No,Parcial (percepción de la oferta educativa como predictor),,
+A25,RQ3 fila,(ver Excel original),,Completado,Fila de RQ3 vacía en el Excel; extraída completa con matriz de correlaciones.
+A26,n (General),n = 123,123 (51 mujeres; 72 hombres),,
+A26,Diseño (General),Transversal,Transversal analítico (comparación de grupos),,
+A26,Magnitud del efecto (RQ3),No reportado ,Ver hojas Efectos / RQ3_Resultados,,
+A26,¿Presenta intervención? (RQ4),No,No,,
+A26,Gl,(ver Excel original),,Matizado,Pruebas t con gl incorrectos (138 para n = 123).
+A27,n (General),n = 8,8 emprendedores,,
+A27,Diseño (General),Cualitativo,Cualitativo (casos múltiples),,
+A27,Magnitud del efecto (RQ3),Análisis temático y de frecuencias cualitativas categóricas,Ver hojas Efectos / RQ3_Resultados,,
+A27,¿Presenta intervención? (RQ4),No,No,,
+A27,RQ2,(ver Excel original),,Corregido,"20 competencias ""Sí"" del Excel no se sustentan; el capítulo describe pocas categorías cualitativas."
+A28,n (General),n= 382,382 emprendimientos,,
+A28,Diseño (General),Transversal,Transversal analítico (modelos predictivos),,
+A28,Magnitud del efecto (RQ3),"Asociaciones Phi: utilidad–sostenibilidad Φ=0,72; utilidad–modelo de negocio Φ=0,61; modelo de negocio–capacitación Φ=0,81; suspensión de actividades–modelo de negocio Φ=0,65; apoyo gubernamental–util",Ver hojas Efectos / RQ3_Resultados,,
+A28,¿Presenta intervención? (RQ4),No,No,,
+A28,RQ3 Magnitud,(ver Excel original),,Verificado,Phi reportados correctamente; sin valores p.
+A29,n (General),n = 252,252,,
+A29,Diseño (General),Transversal,Transversal analítico (análisis de condiciones necesarias),,
+A29,Magnitud del efecto (RQ3),Coeficientes NCA (Free Disposal Hull): Crecimiento personal -> Desarrollo de productos d = 0.183; Propósito de vida -> Gestión de RRHH d = 0.182.,Ver hojas Efectos / RQ3_Resultados,,
+A29,¿Presenta intervención? (RQ4),No,No,,
+A29,Técnica,(ver Excel original),,Verificado,NCA; d de necesidad no comparable con otros tamaños de efecto.
+A30,n (General),n = 544,544 respuestas completas,,
+A30,Diseño (General),Transversal,Transversal analítico,,
+A30,Magnitud del efecto (RQ3),"Se reportan coeficientes de correlación de Spearman (p. ej., el rasgo de apertura en estudiantes de ingeniería hacia el e-commerce presentó r=0.223; el rasgo de agencia en estudiantes de administració",Ver hojas Efectos / RQ3_Resultados,,
+A30,¿Presenta intervención? (RQ4),No,No,,
+A30,RQ3 Magnitud,(ver Excel original),,Verificado,Correlaciones de Spearman verificadas visualmente; se extrajeron las 60.
+A31,n (General),n = 491,"491 (308 ""no ha emprendido""; 183 ""ha emprendido o desea hacerlo"")",,
+A31,Diseño (General),Predictivo,Transversal analítico (clasificación con Random Forest),,
+A31,Magnitud del efecto (RQ3),"Importancia de características según índice Gini (Variables AP4, NE3, AS1 como principales predictores)",Ver hojas Efectos / RQ3_Resultados,,
+A31,¿Presenta intervención? (RQ4),No,No,,
+A31,RQ3 Significancia,(ver Excel original),,Corregido,"Random Forest no produce valores p; ""p < 0,01"" del Excel no está en el artículo."
+A31,DOI,(ver Excel original),,Pendiente,El PDF solo muestra el DOI de la revista; DOI del artículo no identificado.
+A32,n (General),n= 2016,216,,
+A32,Diseño (General),Transversal,Validación de instrumento (transversal),,
+A32,Magnitud del efecto (RQ3),"Diferencia de medias: 13,11 puntos. IC95%: 8,78–17,40. Welch: t=−5,81; gl=34, con signo determinado por el orden de comparación. Cohen's d reportado: 1,27. ANCOVA: η² parcial=0,219 para tipo de empres",Ver hojas Efectos / RQ3_Resultados,,
+A32,¿Presenta intervención? (RQ4),No,No,,
+A32,RQ1 perfiles,(ver Excel original),,Verificado con matiz,"Niveles de la escala definidos por jueces; 85,6% en nivel alto."
+A33,n (General),n = 1006,1006 (55% mujeres ≈ 553; 45% hombres ≈ 453; n por grupo calculado por el revisor),,
+A33,Diseño (General),Transversal,Transversal analítico,,
+A33,Magnitud del efecto (RQ3),Soporte social -> Intención: Hombres β = 0.148 (sig) vs Mujeres β = 0.042 (no sig).,Ver hojas Efectos / RQ3_Resultados,,
+A33,¿Presenta intervención? (RQ4),No,No,,
+A33,Correlaciones,(ver Excel original),,Ampliado,Dos matrices 10×10 (mujeres y hombres).
+A34,n (General),"N = 149 casos válidos analizados (de 173 cuestionarios aplicados, 24 fueron descartados por inconsistencias).",149 (24 descartados por respuestas incorrectas),,
+A34,Diseño (General),Correlacional,Transversal analítico,,
+A34,Magnitud del efecto (RQ3),Coeficientes de regresión (β = 0.564 para el índice de habilidades de internet sobre marketing digital; R² ajustado entre 0.174 y 0.558 según el modelo).,Ver hojas Efectos / RQ3_Resultados,,
+A34,¿Presenta intervención? (RQ4),No,No,,
+A34,Título,(ver Excel original),,Corregido,"Título publicado: ""The relation between digital marketing, internet skills, and business characteristics; A study of female entrepreneurs""."
+A34,DOI,(ver Excel original),,Corregido,10.22201/fca.24488410e.2024.5081 (el Excel tenía una URL de búsqueda de Google).
+A34,Decisión de corpus,(ver Excel original),,Resuelto,Se mantiene por decisión del equipo.
+A35,n (General),n = 740,"740 válidos (264 carreras afines a negocios ""ProBC""; 476 no afines)",,
+A35,Diseño (General),Predictivo,Transversal analítico,,
+A35,Magnitud del efecto (RQ3),Odds Ratios significativos para experiencia laboral (hombres) y entorno familiar/carrera (mujeres),Ver hojas Efectos / RQ3_Resultados,,
+A35,¿Presenta intervención? (RQ4),No,No (carrera afín a negocios como exposición observacional),,
+A35,n por sexo,(ver Excel original),,Verificado con matiz,261 + 478 = 739 (total declarado 740).
+A35,Tabla logit,(ver Excel original),,Ampliado,Inconsistencias Exp(β)/β y en constantes documentadas.
+A36,n (General),n = 1000,1000,,
+A36,Diseño (General),Transversal,Transversal analítico (clasificación con aprendizaje automático),,
+A36,Magnitud del efecto (RQ3),"Importancia relativa reportada por la ANN: MI2: 19,8% (corto), 21,1% (mediano), 20,2% (largo); MI6: 21,3%, 22,8% y 23,8%; MI7: 19,8%, 23,2% y 25,8%. Rendimiento ANN: exactitud de 99,72% (corto), 99,02",Ver hojas Efectos / RQ3_Resultados,,
+A36,¿Presenta intervención? (RQ4),No,No,,
+A36,RQ3,(ver Excel original),,Matizado,Métricas del clasificador sin esquema de validación; instrumento no validado.
+A37,n (General),n = 135,135,,
+A37,Diseño (General),Correlacional,Transversal analítico,,
+A37,Magnitud del efecto (RQ3),r = 0.78 (relación perfil - visión emprendedora); autoconfianza y presentimiento r = 1.0; liderazgo y predicción r = 1.0.,Ver hojas Efectos / RQ3_Resultados,,
+A37,¿Presenta intervención? (RQ4),No,No,,
+A37,Correlaciones,(ver Excel original),,Matizado,r = 1 y r = 0 inverosímiles; no usar en metaanálisis.
+A38,n (General),n = 384,384 (151 rurales; 233 urbanas),,
+A38,Diseño (General),Transversal,Transversal analítico,,
+A38,Magnitud del efecto (RQ3),Coeficientes de regresión para el perfil emprendedor (0.046 en la muestra total; 0.061 en el área urbana) y para el emprendimiento familiar (2.73 en la muestra total; 4.87 en el área urbana).,Ver hojas Efectos / RQ3_Resultados,,
+A38,¿Presenta intervención? (RQ4),No,No,,
+A38,RQ3 Tipo de relación,(ver Excel original),,Corregido,"""Causal (GLS)"" → asociación observacional ajustada (MCG)."
+A39,n (General),"Fase 0 (Línea de base): Muestra inicial evaluada antes del programa.
+Fase 1 (Corto plazo, 6 meses): n = 61 emprendedores","Etapa 1: 61 (8 sin formación, 29 plan de negocios, 24 canvas); etapa 2: 48 (8 / 25 / 15); unidad de análisis: metas (5 por persona; 810 observaciones con Heckman)",,
+A39,Diseño (General),Longitudinal,Cuasi experimental con comparador no equivalente (no seleccionados) y seguimiento a 6 y 18 meses,,
+A39,Magnitud del efecto (RQ3),Aumentos estadísticamente significativos en subescalas de esperanza y logro de metas (p < 0.01),Ver hojas Efectos / RQ3_Resultados,,
+A39,¿Presenta intervención? (RQ4),Sí,Sí,,
+A39,RQ4 diseño,(ver Excel original),,Matizado,Comparador de solo 8 no formados; unidad de análisis = metas; atrición muy alta.
+A40,n (General),n = 245,245,,
+A40,Diseño (General),Transversal,Transversal descriptivo-comparativo (no experimental),,
+A40,Magnitud del efecto (RQ3),"No se reportan tamaños de efecto estandarizados como Cohen's d, Hedges' g o correlaciones biseriales de rango. Se presentan diferencias de medias, estadísticos t, U y valores p. Como ejemplo descripti",Ver hojas Efectos / RQ3_Resultados,,
+A40,¿Presenta intervención? (RQ4),No,No,,
+A40,Diseño,(ver Excel original),,Corregido,"El artículo se autodenomina ""experimental""; es transversal descriptivo-comparativo."
+A40,RQ1 perfiles,(ver Excel original),,Matizado,"Terciles de un compuesto, con comparación circular."
+A41,n (General),n = 1838,1838 (1735 latinoamericanos; 103 españoles); 757 mujeres y 1081 hombres,,
+A41,Diseño (General),Transversal,"Transversal analítico (comparación por sexo); el grupo ""control"" español no se analiza",,
+A41,Magnitud del efecto (RQ3),"ANOVA por género: diferencias de medias altamente significativas en creatividad, riesgo y problemas (p < 0.05).",Ver hojas Efectos / RQ3_Resultados,,
+A41,¿Presenta intervención? (RQ4),Sí,Parcial (exposición a una asignatura de emprendimiento; efecto no evaluado),,
+A41,RQ4 intervención,(ver Excel original),,Corregido,"No hay pretest; el ""control"" español no se analiza; el diseño es transversal por sexo."
+A42,n (General),$n_{inicial} = 327$ (pre-test); $n_{final} = 156$ (post-test). Muestra total analizada en contraste: $N = 483$ observaci,"Pretest 327; postest 156 (atrición 52,3%, calculada por el revisor)",,
+A42,Diseño (General),Cuasi experimental,Pretest-postest de grupo único con muestras no pareadas (atrición 52%),,
+A42,Magnitud del efecto (RQ3),"No reportado. (El estudio expone diferencias de medias emparejadas, pero omite un indicador estandarizado del tamaño del efecto).",Ver hojas Efectos / RQ3_Resultados,,
+A42,¿Presenta intervención? (RQ4),Sí,Sí,,
+A42,Diseño y análisis,(ver Excel original),,Ampliado,Muestras no pareadas (327/156) analizadas con t independiente; escala 1 = totalmente de acuerdo (dirección ambigua); único cambio significativo: disminución de necesidad de logro.
+A43,n (General),n = 5777,5777 (casos completos en los modelos),,
+A43,Diseño (General),Transversal,Transversal analítico (datos secundarios),,
+A43,Magnitud del efecto (RQ3),Efectos marginales significativos en 5 países de América Latina,Ver hojas Efectos / RQ3_Resultados,,
+A43,¿Presenta intervención? (RQ4),No,No,,
+A43,DOI,(ver Excel original),,Corregido,10.1080/13504851.2013.875104.
+A43,n,(ver Excel original),,Resuelto,9384 encuestados; 5777 casos completos en los modelos.
+A44,n (General),n = 340,340,,
+A44,Diseño (General),Transversal,Transversal analítico,,
+A44,Magnitud del efecto (RQ3),"Coeficientes estandarizados PLS-SEM: ABEX→INEM: β=0,128; EX→INEM: β=0,200; CON→INEM: β=0,238; NEU→INEM: β=−0,072; EDU→INEM: β=0,064; NEGPRO→INEM: β=0,261. Varianza explicada: R²(INEM)=0,253. Relevanci",Ver hojas Efectos / RQ3_Resultados,,
+A44,¿Presenta intervención? (RQ4),No,Parcial (exposición observacional),,
+A44,Población,(ver Excel original),,Matizado,"Estudiantes técnicos de nivel medio (ETEC), no universitarios."
+A44,Correlaciones,(ver Excel original),,Pendiente,Solo en material suplementario; no incluidas en el PDF.
+A45,n (General),n = 1060,1060 (casos válidos con pretest y postest; sin datos faltantes),,
+A45,Diseño (General),Cuasi experimental,Pretest-postest de grupo único (sin grupo control),,
+A45,Magnitud del efecto (RQ3),β = -0.25 (CGI sobre intención),Ver hojas Efectos / RQ3_Resultados,,
+A45,¿Presenta intervención? (RQ4),Sí,Sí,,
+A45,Diseño,(ver Excel original),,Corregido,"Pretest-postest de grupo único, sin control (los autores lo llaman cuasi experimental)."
+A45,RQ3/RQ4,(ver Excel original),,Ampliado,"Medias y DE pre/post y del cambio extraídas: EI 59,2 → 58,2."
+A46,n (General),n = 45,45 válidas,,
+A46,Diseño (General),Transversal,Transversal configuracional (fsQCA),,
+A46,Magnitud del efecto (RQ3),"Cobertura de la solución = 0.78, Consistencia = 0.89",Ver hojas Efectos / RQ3_Resultados,,
+A46,¿Presenta intervención? (RQ4),No,"No (participantes de programas de apoyo, sin evaluación del programa)",,
+A46,DOI,(ver Excel original),,Verificado,10.1177/23409444231220951 pertenece a A46.
+A46,RQ3 Magnitud,(ver Excel original),,Corregido,"Cobertura 0,66 y consistencia 0,91 (General era correcto)."
+A47,n (General),n= 8,8 casos (8 propietarios) + 1 directivo de la American Craft Spirits Association; 182 eventos de decisión codificados,,
+A47,Diseño (General),Cualitativo,Cualitativo (casos múltiples),,
+A47,Magnitud del efecto (RQ3),182 eventos de decisión codificados (cambio secuencial de 76% causación a 81% efectuación).,Ver hojas Efectos / RQ3_Resultados,,
+A47,¿Presenta intervención? (RQ4),No,No,,
+A47,RQ3 Magnitud,(ver Excel original),,Matizado,"76%/81% son lecturas de un gráfico (Figura 1), no cifras reportadas."
+A48,n (General),n = 763,763 (Ecuador 382; Cuba 381),,
+A48,Diseño (General),Transversal,Transversal analítico (comparación entre países),,
+A48,Magnitud del efecto (RQ3),Clusters estadísticamente diferenciados por perfil de gastos y dedicación horaria (p < 0.01),Ver hojas Efectos / RQ3_Resultados,,
+A48,¿Presenta intervención? (RQ4),No,No,,
+A49,n (General),n = 85,85 (71%),,
+A49,Diseño (General),Exploratorio,Mixto descriptivo (estudio de caso),,
+A49,Magnitud del efecto (RQ3),71.9% valora la asignatura como clave para emprender; 85% prefiere docentes empresarios.,Ver hojas Efectos / RQ3_Resultados,,
+A49,¿Presenta intervención? (RQ4),Sí,Parcial (formación en emprendimiento evaluada solo mediante percepciones),,
+A49,Decisión de corpus,(ver Excel original),,Resuelto,"Se mantiene por decisión del equipo; estudio de percepciones, sin evaluación de efectos."
+A50,n (General),n = 210,104 con pre y post (deducido de t(103)),,
+A50,Diseño (General),Cuasi experimental,Pretest-postest de grupo único,,
+A50,Magnitud del efecto (RQ3),"Tamaños de efecto de pequeños a medianos (d de Cohen = 0.40 a 0.63); en el modelo predictivo, coeficientes \beta = 0.24 a 0.33, explicando el 58% de la varianza en el cambio total (R^2 = 0.58).",Ver hojas Efectos / RQ3_Resultados,,
+A50,¿Presenta intervención? (RQ4),Sí,Sí,,
+A50,n,(ver Excel original),,Ampliado,104 pareados de 210 (deducido de t(103)).
+A51,n (General),n = 328,328 (165 hombres; 163 mujeres) — MISMA MUESTRA QUE A53,,
+A51,Diseño (General),Transversal,Transversal descriptivo,,
+A51,Magnitud del efecto (RQ3),"Cuatro clusters diferenciados (Averages, Low averages, High averages, Opposite) con F-tests significativos",Ver hojas Efectos / RQ3_Resultados,,
+A51,¿Presenta intervención? (RQ4),No,No,,
+A51,Muestra,(ver Excel original),,Confirmado,Misma muestra que A53 (ID de muestra compartido).
+A51,RQ3 técnica,(ver Excel original),,Corregido,"Sin MANOVA/ANOVA; solo descriptivos, ACP y conglomerados."
+A52,n (General),n = 17,17 (10 hombres; 7 mujeres),,
+A52,Diseño (General),Cuasi experimental,Pretest-postest de grupo único (n = 17),,
+A52,Magnitud del efecto (RQ3),"Cambios descriptivos: emprendimiento social +0,25 (4,20→4,45); pensamiento complejo +0,25 (4,31→4,56); autoeficacia +0,25 (4,21→4,46). Asociaciones identificadas como R²: emprendimiento social–pensami",Ver hojas Efectos / RQ3_Resultados,,
+A52,¿Presenta intervención? (RQ4),Sí,Sí,,
+A52,Diseño,(ver Excel original),,Corregido,"Pretest-postest de grupo único (n = 17); ""correlaciones"" son R²."
+A53,n (General),n = 328,328 (165 hombres; 163 mujeres) — MISMA MUESTRA QUE A51,,
+A53,Diseño (General),Transversal,Transversal descriptivo,,
+A53,Magnitud del efecto (RQ3),Descenso en la percepción de logro según la edad: 9.35% insatisfechos en grupo 18-20 vs 14.28% insatisfechos en grupo 21-22.,Ver hojas Efectos / RQ3_Resultados,,
+A53,¿Presenta intervención? (RQ4),No,No,,
+A53,Muestra,(ver Excel original),,Confirmado,Misma muestra que A51.
+A54,n (General),"n = 19 entrevistas formales, 50 h de observación, 222 publicaciones, 178 documentos.",Caso 1: 9 fintechs (entrevistas de ≈50 min); caso 2: 5 startups/pymes IoT + actores clave del ecosistema,,
+A54,Diseño (General),Exploratorio,Cualitativo (casos múltiples),,
+A54,Magnitud del efecto (RQ3),No reportado,Ver hojas Efectos / RQ3_Resultados,,
+A54,¿Presenta intervención? (RQ4),No,No,,
+A55,n (General),n = 1004,1004,,
+A55,Diseño (General),Transversal,Transversal analítico,,
+A55,Magnitud del efecto (RQ3),"Características sobre Intención: Path = 0.582, Autoeficacia: Path = 0.401.",Ver hojas Efectos / RQ3_Resultados,,
+A55,¿Presenta intervención? (RQ4),Parcial,Parcial (exposición observacional),,
+A55,RQ3 Magnitud,(ver Excel original),,Verificado,"Path = 0,582/0,401 son medias bootstrap reportadas (Tabla 4); con un solo predictor equivalen a r."
+A56,n (General),n = 278,"278 fundadores (12,09%); muestra nacional de comparación: 3217 gerentes",,
+A56,Diseño (General),Transversal,Transversal analítico (comparación con muestra de referencia),,
+A56,Magnitud del efecto (RQ3),No reportado,Ver hojas Efectos / RQ3_Resultados,,
+A56,¿Presenta intervención? (RQ4),No,"No (77% había pasado por programas de aceleración, sin evaluación de su efecto)",,
+A57,n (General),n = 418,418,,
+A57,Diseño (General),Predictivo,Transversal analítico,,
+A57,Magnitud del efecto (RQ3),"Beta = 0.38 (planificación -> perfil), Beta = 0.45 (perfil -> intención); R² = 0.48",Ver hojas Efectos / RQ3_Resultados,,
+A57,¿Presenta intervención? (RQ4),No,No,,
+A57,RQ3 Magnitud,(ver Excel original),,Corregido,"0,38/0,45/R² = 0,48 no existen. Valores publicados: 0,751/0,184/R² = 0,741 y 0,566, con probable permutación de etiquetas (ver Discrepancias)."
+A57,Hipótesis de la Fase 1,(ver Excel original),,Corregido,"La conjetura de pesos formativos (Fase 1) no aplica: el ""perfil"" es un constructo reflexivo de creencias sobre las mujeres."
+A58,n (General),n = 17,17 (Tabla III; gl = 16 en la Tabla IV),,
+A58,Diseño (General),Cuasi experimental,Pretest-postest de grupo único,,
+A58,Magnitud del efecto (RQ3),"Diferencias medias: creatividad e innovación +0,765; negociación +0,647; iniciativa +0,412; necesidad de logro +0,412. A partir de los estadísticos t, suponiendo pruebas pareadas, pueden calcularse va",Ver hojas Efectos / RQ3_Resultados,,
+A58,¿Presenta intervención? (RQ4),Sí,Sí,,
+A58,RQ2 fila vacía,(ver Excel original),,Completado,13 características y batería de instrumentos extraídas.
+A58,Diseño,(ver Excel original),,Corregido,"Pretest-postest de grupo único, n = 17."
+A59,n (General),n = 1027,1027,,
+A59,Diseño (General),Correlacional,Transversal analítico,,
+A59,Magnitud del efecto (RQ3),Actitud -> Intención β = 0.678; Control -> Intención β = 0.262,Ver hojas Efectos / RQ3_Resultados,,
+A59,¿Presenta intervención? (RQ4),No,No,,
+A59,RQ3 Magnitud,(ver Excel original),,Verificado,"0,678 / 0,262 / indirecto 0,606."
+A60,n (General),n = 4214,4214,,
+A60,Diseño (General),Transversal,Transversal analítico,,
+A60,Magnitud del efecto (RQ3),"R² = 0.670 (El modelo explica el 67% de la varianza de la intención emprendedora). Coeficientes clave: Actitudes (b=0.538), Control conductual percibido (b=0.273), Normas subjetivas (b=0.129).",Ver hojas Efectos / RQ3_Resultados,,
+A60,¿Presenta intervención? (RQ4),No,No,,
+A60,Muestra,(ver Excel original),,Corregido,"Una universidad privada no identificada; ""Bucaramanga y Medellín"" del Excel es afiliación de los autores."
+A60,Correlaciones,(ver Excel original),,Ampliado,Matriz 8×8 extraída y validada al reproducir las regresiones publicadas.
+A61,n (General),n = 356,356 (México 187; Bolivia 169; 154 emprendedores y 202 no emprendedores),,
+A61,Diseño (General),Correlacional,Transversal analítico (comparación de grupos),,
+A61,Magnitud del efecto (RQ3),Diferencias de media F significativas; R² = 0.18 - 0.25,Ver hojas Efectos / RQ3_Resultados,,
+A61,¿Presenta intervención? (RQ4),No,No,,
+A61,Hipótesis,(ver Excel original),,Matizado,H1 refutada por los datos (menos estrés en emprendedores) aunque los autores la dan por verificada.

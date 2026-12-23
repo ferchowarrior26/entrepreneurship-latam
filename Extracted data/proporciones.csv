@@ -1,0 +1,5 @@
+ID,ID_muestra,outcome,grupo_1,n1,p1,grupo_2,n2,p2,prueba_autores,p_texto,OR,ln_OR,ee_ln_OR,fuente,nota
+A06,M-A06,Intención de tener negocio propio,Brasil,383,0.0627,Chile,506,0.0652,χ²,0.878,0.959091477347478,-0.0417688203814694,0.277223854384516,"Tabla 1, p. 4 (proporciones calculadas de 24/383 y 33/506)",Calculado por el revisor a partir de proporciones y n reportados.
+A35,M-A35,Intención emprendedora (sí),Hombres,261,0.702,Mujeres,478,0.638,χ²,0.046,1.33662241484505,0.290145846001388,0.165448438414766,"Tabla 3, p. 121",
+A56,M-A56,"Orientación motivacional ""emprendedora"" (M.A.R.E.)",Fundadores de startups,278,0.3309,Gerentes (muestra nacional),3217,0.13,χ² (4 categorías),<0.001,3.30964671257602,1.19684145033184,0.13782316381183,"Tabla V, p. 25 (fundadores: 37 + 27 + 28 = 92; nacional: 13% redondeado)",
+A61,M-A61,Ser emprendedor universitario (con negocio propio),Bolivia,169,0.4911,México,187,0.3797,χ²(1),"≤0.05 (χ² = 4,42)",1.57651703289558,0.455218004191727,0.215362145069226,"Tabla 5, p. 860 (proporciones calculadas de 83/169 y 71/187)",

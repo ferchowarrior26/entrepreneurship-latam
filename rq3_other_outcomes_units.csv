@@ -1,0 +1,47 @@
+ID,pf,of,dir,country
+A02,Education and support,Venture outcomes,+,PER
+A04,Personal resources,Competences,+,MEX
+A05,Education and support,Competences,+,MEX
+A07,Education and support,Attitude and norms,+,ECU
+A07,Education and support,Self-efficacy,+,ECU
+A10,Education and support,Competences,±,MEX
+A11,Personal resources,Attitude and norms,+,CHL;ECU
+A11,Personal resources,Self-efficacy,+,CHL;ECU
+A12,Competences,Innovation,+,PER
+A12,Competences,Venture outcomes,+,PER
+A13,Competences,Well-being,+,PER
+A15,Competences,Self-efficacy,+,PER
+A16,Competences,Attitude and norms,+,COL
+A16,Competences,Self-efficacy,+,COL
+A16,Norms and beliefs,Attitude and norms,+,COL
+A16,Norms and beliefs,Self-efficacy,+,COL
+A18,Competences,Self-efficacy,+,MEX
+A18,Education and support,Self-efficacy,+,MEX
+A21,Education and support,Competences,+,BRA
+A22,Education and support,Attitude and norms,+,COL
+A22,Education and support,Self-efficacy,+,COL
+A22,Personal resources,Attitude and norms,+,COL
+A22,Personal resources,Self-efficacy,+,COL
+A23,Competences,Attitude and norms,+,ECU
+A23,Competences,Self-efficacy,+,ECU
+A24,Competences,Attitude and norms,+,MEX
+A24,Competences,Self-efficacy,+,MEX
+A24,Norms and beliefs,Attitude and norms,+,MEX
+A24,Norms and beliefs,Self-efficacy,+,MEX
+A25,Education and support,Self-efficacy,+,PER
+A28,Education and support,Venture outcomes,+,ECU
+A29,Personal resources,Self-efficacy,+,BRA
+A33,Norms and beliefs,Attitude and norms,+,PER
+A33,Norms and beliefs,Self-efficacy,+,PER
+A34,Competences,Venture outcomes,±,PRI;VEN;ARG;COL
+A37,Competences,Competences,+,PER
+A38,Competences,Venture outcomes,±,ECU
+A38,Education and support,Venture outcomes,±,ECU
+A43,Competences,Well-being,+,ARG;BRA;CHL;MEX;VEN
+A57,Competences,Competences,+,BRA
+A59,Norms and beliefs,Attitude and norms,+,CHL
+A59,Norms and beliefs,Self-efficacy,+,CHL
+A60,Competences,Self-efficacy,+,COL
+A60,Norms and beliefs,Attitude and norms,+,COL
+A60,Personal resources,Self-efficacy,+,COL
+A61,Personal resources,Well-being,+,MEX;BOL

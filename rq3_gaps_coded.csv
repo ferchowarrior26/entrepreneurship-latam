@@ -1,0 +1,44 @@
+ID,ID_resultado,cls,domain,class,paises_iso3,subregion
+A01,A01-R02,2,Institutional and structural conditions,Self-perceived need,COL,Andean
+A03,A03-R02,4,Entrepreneurship training and knowledge,Not demonstrated,BRA,Brazil
+A03,A03-R03,3,Entrepreneurship training and knowledge,Inferred by the authors,BRA,Brazil
+A05,A05-R01a,1a,"Other (English, empowerment)",Level deficit against a criterion,MEX,Mexico
+A05,A05-R01b,4,Entrepreneurship training and knowledge,Not demonstrated,MEX,Mexico
+A05,A05-R04,3,Entrepreneurship training and knowledge,Inferred by the authors,MEX,Mexico
+A06,A06-R02,2,Entrepreneurship training and knowledge,Self-perceived need,BRA;CHL,Multisubregional
+A07,A07-R04,3,Institutional and structural conditions,Inferred by the authors,ECU,Andean
+A09,A09-R04,4,"Intention, attitude and self-efficacy",Not demonstrated,PER,Andean
+A10,A10-R01,1b,Digital skills,Group difference with statistical test,MEX,Mexico
+A10,A10-R03,1b,Digital skills,Group difference with statistical test,MEX,Mexico
+A11,A11-R02,1b,"Intention, attitude and self-efficacy",Group difference with statistical test,CHL;ECU,Multisubregional
+A13,A13-R01,2,Digital skills,Self-perceived need,PER,Andean
+A14,A14-R01,4,Personal and socio-emotional competences,Not demonstrated,PER,Andean
+A14,A14-R02,2,Personal and socio-emotional competences,Self-perceived need,PER,Andean
+A16,A16-R03,3,Planning and product development,Inferred by the authors,COL,Andean
+A17,A17-R02,1b,"Intention, attitude and self-efficacy",Group difference with statistical test,ECU,Andean
+A18,A18-R03,3,Entrepreneurship training and knowledge,Inferred by the authors,MEX,Mexico
+A19,A19-R02,1a,Financial and business management,Level deficit against a criterion,DOM;HTI,Central America and Caribbean
+A26,A26-R01,1b,Personal and socio-emotional competences,Group difference with statistical test,MEX,Mexico
+A26,A26-R02,2,Financial and business management,Self-perceived need,MEX,Mexico
+A27,A27-R02,3,Institutional and structural conditions,Inferred by the authors,BRA,Brazil
+A30,A30-R01,1b,"Intention, attitude and self-efficacy",Group difference with statistical test,CHL;ECU,Multisubregional
+A31,A31-R02,3,Planning and product development,Inferred by the authors,COL,Andean
+A31,A31-R03,2,Financial and business management,Self-perceived need,COL,Andean
+A32,A32-R01,1b,Digital skills,Group difference with statistical test,BRA,Brazil
+A32,A32-R02,2,Digital skills,Self-perceived need,BRA,Brazil
+A33,A33-R02,2,Entrepreneurship training and knowledge,Self-perceived need,PER,Andean
+A33,A33-R03,4,"Intention, attitude and self-efficacy",Not demonstrated,PER,Andean
+A35,A35-R03,1b,"Intention, attitude and self-efficacy",Group difference with statistical test,ECU,Andean
+A37,A37-R01,2,Personal and socio-emotional competences,Self-perceived need,PER,Andean
+A38,A38-R01,1b,"Other (English, empowerment)",Group difference with statistical test,ECU,Andean
+A40,A40-R01,1b,Personal and socio-emotional competences,Group difference with statistical test,SLV;GTM;NIC,Central America and Caribbean
+A41,A41-R01,1b,Personal and socio-emotional competences,Group difference with statistical test,MEX;ARG;BRA;CHL;COL;CRI;SLV;GTM;URY;ESP,Multisubregional
+A43,A43-R01,1b,"Intention, attitude and self-efficacy",Group difference with statistical test,ARG;BRA;CHL;MEX;VEN,Multisubregional
+A45,A45-R04,1b,"Intention, attitude and self-efficacy",Group difference with statistical test,CHL,Southern Cone
+A48,A48-R02,1b,Institutional and structural conditions,Group difference with statistical test,ECU;CUB,Multisubregional
+A51,A51-R01,4,Personal and socio-emotional competences,Not demonstrated,MEX,Mexico
+A53,A53-R01,2,Financial and business management,Self-perceived need,MEX,Mexico
+A53,A53-R02,3,Financial and business management,Inferred by the authors,MEX,Mexico
+A54,A54-R01,3,Institutional and structural conditions,Inferred by the authors,BRA,Brazil
+A55,A55-R04,3,Planning and product development,Inferred by the authors,BRA,Brazil
+A60,A60-R04,2,"Intention, attitude and self-efficacy",Self-perceived need,COL,Andean
